@@ -1,0 +1,231 @@
+Patient_ID,Admission_Date,Discharge_Date,Department,Admission_Type,Diagnosis,Severity_Level,Age,Insurance_Type,Length_of_Stay_Days,Total_Charges,Insurance_Coverage,Wait_Time_Hours,Number_of_Procedures,Staff_to_Patient_Ratio,Patient_Satisfaction_Score,Complications,Readmitted_30Days
+PT10001,2024-05-17,2024-06-01,Internal Medicine,Emergency,Pneumonia,Critical,43,HMO,15,55123.81,41401.12,7.8,1,3.8,5.9,1,0
+PT10002,2024-08-30,2024-09-12,General Surgery,Emergency,Tumor Removal,High,23,Medicaid,13,48610.53,31031.31,4.3,1,2.9,5.8,0,0
+PT10003,2023-04-13,2023-04-16,Oncology,Urgent,Colon Cancer,Moderate,79,Medicare,3,15424.65,12306.39,3.9,0,1.8,6.6,0,0
+PT10004,2024-12-09,2024-12-15,Orthopedics,Elective,Sports Injury,Low,44,Medicare,6,23061.36,16114.01,0.4,4,2.6,9.1,0,0
+PT10005,2024-04-09,2024-04-15,Orthopedics,Emergency,Joint Replacement,High,30,HMO,6,29412.57,20775.83,3.5,3,2.1,8.5,0,0
+PT10006,2023-10-14,2023-10-19,Orthopedics,Urgent,Sports Injury,Moderate,29,Self-Pay,5,15447.75,0.0,1.0,1,2.6,7.5,0,0
+PT10007,2023-04-20,2023-04-23,Cardiology,Elective,Heart Failure,Low,56,Medicare,3,14468.33,10612.88,1.9,2,1.4,9.2,0,1
+PT10008,2024-04-30,2024-05-05,Neurology,Elective,Migraine,Moderate,46,Private Insurance,5,20008.78,15979.52,1.8,1,1.7,8.4,0,0
+PT10009,2023-12-11,2023-12-16,Orthopedics,Elective,Spinal Injury,Low,47,Self-Pay,5,16380.62,0.0,1.9,2,2.3,5.3,0,1
+PT10010,2024-01-30,2024-02-11,Emergency,Emergency,Stroke,High,36,Medicare,12,59897.59,35942.21,5.9,3,3.1,5.0,0,0
+PT10011,2023-08-20,2023-08-23,Oncology,Urgent,Lung Cancer,Low,58,Self-Pay,3,18473.32,0.0,1.8,0,2.5,6.6,0,1
+PT10012,2024-03-19,2024-03-21,Orthopedics,Elective,Joint Replacement,Low,34,HMO,2,9965.32,9304.89,0.9,3,2.4,5.8,0,0
+PT10013,2024-04-08,2024-04-13,Internal Medicine,Urgent,Kidney Disease,Moderate,22,Medicare,5,20332.96,12950.08,3.0,0,2.8,8.1,0,0
+PT10014,2023-09-21,2023-10-04,Internal Medicine,Urgent,Pneumonia,High,18,Medicare,13,62706.44,44887.57,1.9,2,3.2,7.0,1,0
+PT10015,2024-09-11,2024-09-17,Cardiology,Elective,Heart Failure,Low,67,Self-Pay,6,21729.94,0.0,0.5,1,2.3,9.1,0,0
+PT10016,2024-03-19,2024-03-22,Oncology,Urgent,Lung Cancer,Moderate,68,PPO,3,16029.39,12131.1,1.6,1,1.2,8.3,0,0
+PT10017,2023-10-15,2023-10-20,Oncology,Emergency,Leukemia,High,83,PPO,5,23081.54,21313.43,3.1,3,3.9,9.4,0,0
+PT10018,2023-10-06,2023-10-10,Cardiology,Urgent,Arrhythmia,Low,45,Self-Pay,4,14963.15,0.0,0.7,2,1.3,7.0,1,1
+PT10019,2023-01-18,2023-01-24,Cardiology,Urgent,Arrhythmia,Low,76,Private Insurance,6,22722.5,16378.43,2.3,3,2.7,9.3,0,1
+PT10020,2024-08-25,2024-08-26,Emergency,Urgent,Stroke,Low,33,Medicare,1,7774.64,6126.61,1.3,1,2.1,6.4,0,0
+PT10021,2023-04-02,2023-04-05,Pediatrics,Urgent,Gastroenteritis,Low,9,Private Insurance,3,10013.61,7783.26,2.9,2,2.9,8.8,0,0
+PT10022,2023-06-09,2023-06-10,Internal Medicine,Urgent,COPD,Low,48,HMO,1,7591.71,7098.09,1.6,1,2.4,7.1,0,0
+PT10023,2023-12-11,2023-12-22,Internal Medicine,Emergency,Diabetes,Critical,58,HMO,11,64622.44,56831.86,7.2,3,3.2,6.0,0,0
+PT10024,2024-03-17,2024-03-24,Oncology,Urgent,Lung Cancer,Moderate,69,Medicare,7,21613.08,16619.12,2.1,0,1.8,5.2,1,0
+PT10025,2024-07-05,2024-07-19,Oncology,Emergency,Breast Cancer,Critical,56,Medicaid,14,69963.22,45887.4,7.0,3,3.6,6.5,0,1
+PT10026,2023-08-24,2023-09-01,Orthopedics,Emergency,Fracture,Moderate,26,Medicaid,8,27508.99,21191.87,6.6,3,1.1,7.8,0,0
+PT10027,2024-03-04,2024-03-07,Internal Medicine,Urgent,Kidney Disease,Low,67,HMO,3,10099.44,8982.75,2.1,0,2.4,7.9,0,1
+PT10028,2024-03-03,2024-03-12,Cardiology,Elective,Heart Failure,Moderate,51,Medicare,9,22155.67,13586.31,1.6,1,2.0,8.5,0,0
+PT10029,2023-04-13,2023-04-19,General Surgery,Emergency,Appendectomy,High,64,HMO,6,31006.86,28222.71,2.8,4,3.1,5.3,0,0
+PT10030,2024-01-24,2024-01-29,Oncology,Urgent,Colon Cancer,Moderate,80,Self-Pay,5,22704.55,0.0,1.2,1,1.8,9.5,0,0
+PT10031,2023-06-17,2023-06-26,General Surgery,Elective,Tumor Removal,Moderate,37,Medicare,9,31362.24,19195.29,1.6,3,2.0,9.5,0,0
+PT10032,2023-07-26,2023-07-31,Cardiology,Elective,Arrhythmia,Moderate,71,PPO,5,22694.35,20298.14,0.7,2,1.5,6.2,0,0
+PT10033,2024-10-20,2024-10-25,Internal Medicine,Urgent,Kidney Disease,High,64,Private Insurance,5,21692.56,17187.13,3.8,1,2.2,10.0,1,0
+PT10034,2023-09-09,2023-09-16,General Surgery,Elective,Tumor Removal,Moderate,26,Medicaid,7,27342.45,17425.18,0.7,2,2.1,9.7,0,0
+PT10035,2023-05-02,2023-05-06,Orthopedics,Elective,Joint Replacement,Moderate,80,Medicare,4,15888.28,9927.63,1.4,1,2.0,6.7,0,0
+PT10036,2024-02-07,2024-02-13,Cardiology,Elective,Coronary Artery Disease,Moderate,75,HMO,6,20327.47,17231.2,1.2,2,1.7,6.6,0,0
+PT10037,2024-10-09,2024-10-22,Emergency,Emergency,Acute Appendicitis,Critical,63,Medicare,13,55900.64,41008.03,4.2,1,3.8,,0,0
+PT10038,2024-02-05,2024-02-12,Pediatrics,Elective,Gastroenteritis,Moderate,5,Medicare,7,21822.69,16909.12,1.0,0,2.2,5.1,0,0
+PT10039,2023-10-23,2023-10-30,Neurology,Elective,Stroke,Moderate,23,Medicare,7,24550.44,19281.61,0.8,1,1.5,6.7,0,0
+PT10040,2023-04-19,2023-04-23,General Surgery,Elective,Hernia Repair,Low,19,Medicaid,4,24530.7,16511.43,0.4,2,1.0,5.7,0,0
+PT10041,2023-04-26,2023-04-30,Neurology,Urgent,Migraine,Moderate,73,HMO,4,20781.07,17381.71,3.2,2,1.3,,0,0
+PT10042,2024-11-23,2024-11-24,Neurology,Urgent,Parkinsons Disease,Low,24,Self-Pay,1,10617.45,,2.3,2,,6.9,0,0
+PT10043,2023-12-22,2023-12-26,Internal Medicine,Emergency,Kidney Disease,Moderate,32,Medicare,4,14707.55,10681.86,3.9,2,2.6,7.9,0,0
+PT10044,2024-03-08,2024-03-17,Emergency,Emergency,Acute Appendicitis,High,42,Private Insurance,9,24921.6,20804.73,5.4,1,2.9,9.3,1,0
+PT10045,2023-06-01,2023-06-03,Internal Medicine,Elective,Kidney Disease,Moderate,65,PPO,2,11145.42,9193.97,1.3,0,2.7,6.4,0,1
+PT10046,2023-07-29,2023-08-02,General Surgery,Urgent,Gallbladder Removal,Low,64,Medicaid,4,20032.08,14183.97,1.0,4,2.8,5.2,0,0
+PT10047,2024-04-07,2024-04-08,Pediatrics,Urgent,Asthma,Low,12,HMO,1,7612.18,5400.64,3.1,2,2.7,8.3,0,0
+PT10048,2024-03-22,2024-03-25,Neurology,Elective,Migraine,Low,35,Medicare,3,17068.7,13120.22,0.6,1,2.8,7.7,0,0
+PT10049,2024-08-18,2024-08-22,Oncology,Urgent,Breast Cancer,High,55,Medicare,4,19559.04,13548.75,3.1,3,3.9,8.1,0,0
+PT10050,2024-03-13,2024-03-16,Oncology,Elective,Lung Cancer,Low,62,HMO,3,16525.08,15135.81,0.4,1,1.0,6.5,0,0
+PT10051,2023-06-03,2023-06-06,Cardiology,Urgent,Heart Failure,Moderate,49,Private Insurance,3,15435.84,12580.52,0.9,4,1.5,5.6,0,0
+PT10052,2023-08-18,2023-09-04,General Surgery,Emergency,Appendectomy,Critical,69,Medicaid,17,87191.17,57812.68,2.0,3,4.6,4.7,0,0
+PT10053,2023-12-22,2023-12-26,Emergency,Emergency,Acute Appendicitis,High,73,HMO,4,23967.71,18136.63,7.8,3,,8.7,0,0
+PT10054,2024-04-17,2024-04-21,Neurology,Emergency,Parkinsons Disease,Moderate,60,HMO,4,17913.02,12890.72,3.6,0,,6.1,0,0
+PT10055,2024-01-20,2024-01-22,Internal Medicine,Urgent,COPD,Moderate,35,Self-Pay,2,11732.92,0.0,1.2,1,1.5,7.5,0,0
+PT10056,2024-08-17,2024-08-22,General Surgery,Elective,Tumor Removal,Moderate,29,PPO,5,26287.43,19405.4,0.5,3,2.4,8.8,0,0
+PT10057,2024-04-28,2024-05-09,General Surgery,Emergency,Gallbladder Removal,Critical,41,Private Insurance,11,64726.99,57008.5,4.4,3,4.3,7.9,0,1
+PT10058,2024-07-04,2024-07-08,Cardiology,Elective,Arrhythmia,Low,68,PPO,4,18253.84,16909.72,0.8,2,1.6,7.9,0,0
+PT10059,2024-10-10,2024-10-20,General Surgery,Elective,Gallbladder Removal,Moderate,66,PPO,10,33787.57,24664.22,1.7,1,,,0,0
+PT10060,2024-10-06,2024-10-13,General Surgery,Emergency,Appendectomy,High,33,HMO,7,33815.35,26202.14,2.9,1,3.9,6.9,0,0
+PT10061,2023-06-23,2023-07-04,Oncology,Emergency,Colon Cancer,Critical,50,Medicare,11,40133.69,28798.97,1.9,2,4.2,5.8,0,1
+PT10062,2023-08-12,2023-08-16,Pediatrics,Elective,Pneumonia,Moderate,9,HMO,4,12307.24,9856.17,0.7,0,2.0,5.4,0,0
+PT10063,2023-08-09,2023-08-12,Internal Medicine,Urgent,Diabetes,Low,52,PPO,3,10905.73,9318.54,1.1,2,2.6,5.9,0,0
+PT10064,2023-01-22,2023-01-28,Cardiology,Urgent,Hypertension,Moderate,53,Private Insurance,6,17968.43,16282.05,3.4,3,2.0,7.7,1,0
+PT10065,2023-05-27,2023-05-30,Neurology,Elective,Stroke,Low,44,Self-Pay,3,17458.45,0.0,1.3,0,1.4,7.9,0,0
+PT10066,2023-01-27,2023-02-01,Cardiology,Elective,Arrhythmia,Moderate,71,HMO,5,21003.38,19764.63,1.2,3,1.0,5.1,0,0
+PT10067,2024-08-04,2024-08-12,Neurology,Urgent,Migraine,High,48,Self-Pay,8,26744.97,0.0,2.6,1,2.4,8.6,1,0
+PT10068,2023-07-15,2023-07-21,Neurology,Emergency,Parkinsons Disease,Moderate,21,HMO,6,26454.47,21135.9,4.3,0,3.0,6.2,0,0
+PT10069,2024-05-20,2024-05-22,Neurology,Urgent,Parkinsons Disease,Low,29,Self-Pay,2,11851.71,0.0,1.7,1,2.5,9.2,0,0
+PT10070,2024-05-29,2024-06-03,Neurology,Emergency,Migraine,High,42,Medicaid,5,22667.59,16129.11,3.0,3,3.0,8.9,0,1
+PT10071,2024-07-15,2024-07-16,Neurology,Urgent,Epilepsy,Low,30,HMO,1,10013.55,8046.24,1.2,2,2.1,7.7,0,0
+PT10072,2023-08-09,2023-08-12,General Surgery,Elective,Tumor Removal,Moderate,62,Private Insurance,3,17447.18,12761.94,0.8,3,2.7,8.7,0,0
+PT10073,2023-07-14,2023-07-18,Internal Medicine,Elective,Kidney Disease,Moderate,63,Medicare,4,13119.48,9889.94,1.7,2,2.5,9.6,1,0
+PT10074,2023-01-26,2023-02-01,Neurology,Urgent,Migraine,Moderate,74,Self-Pay,6,22811.45,0.0,0.9,1,,9.3,0,0
+PT10075,2023-05-28,2023-06-02,Cardiology,Elective,Coronary Artery Disease,Moderate,58,Self-Pay,5,20945.37,0.0,1.0,3,2.7,,0,0
+PT10076,2023-07-26,2023-08-03,Cardiology,Urgent,Arrhythmia,Moderate,48,Medicaid,8,28845.35,22206.07,3.3,2,2.9,6.2,1,0
+PT10077,2024-01-02,2024-01-08,Orthopedics,Elective,Spinal Injury,Low,70,Medicare,6,20017.12,13073.04,1.3,4,2.0,7.3,0,0
+PT10078,2023-08-14,2023-08-16,Oncology,Elective,Breast Cancer,Low,56,HMO,2,14235.34,11055.04,1.0,1,2.1,5.1,1,0
+PT10079,2024-09-26,2024-10-02,Internal Medicine,Urgent,Kidney Disease,High,57,HMO,6,20052.56,17578.86,1.6,3,2.6,6.9,1,0
+PT10080,2024-08-07,2024-08-09,Oncology,Elective,Colon Cancer,Moderate,72,Medicaid,2,13326.99,8466.15,0.9,1,2.8,6.6,0,0
+PT10081,2023-07-22,2023-07-27,Emergency,Emergency,Stroke,Moderate,78,Medicaid,5,22284.5,14341.69,6.4,0,1.8,5.7,0,0
+PT10082,2023-07-23,2023-07-26,Neurology,Elective,Parkinsons Disease,Low,62,Self-Pay,3,18287.68,0.0,0.8,1,2.2,8.8,0,1
+PT10083,2023-06-04,2023-06-11,Emergency,Emergency,Trauma,Critical,38,Medicare,7,43274.15,34311.56,4.6,1,3.0,5.9,0,0
+PT10084,2023-02-12,2023-02-17,Cardiology,Urgent,Hypertension,Moderate,67,Medicaid,5,21106.38,13948.23,3.9,1,2.4,7.5,0,0
+PT10085,2023-09-27,2023-10-02,Emergency,Emergency,Trauma,Moderate,20,Medicaid,5,12774.82,9715.58,2.8,0,1.9,6.1,0,0
+PT10086,2024-03-26,2024-04-05,Orthopedics,Emergency,Joint Replacement,Moderate,57,PPO,10,32554.42,24769.11,3.3,3,1.1,7.8,0,0
+PT10087,2024-05-16,2024-05-22,Pediatrics,Emergency,Asthma,High,10,PPO,6,19177.95,14858.98,2.1,1,2.2,7.5,0,0
+PT10088,2023-07-29,2023-08-01,Pediatrics,Urgent,Gastroenteritis,Moderate,3,Self-Pay,3,13730.42,0.0,1.0,2,2.3,8.6,0,0
+PT10089,2024-09-16,2024-09-23,Oncology,Urgent,Lung Cancer,Moderate,65,HMO,7,20873.84,15781.91,3.5,2,1.8,6.5,0,1
+PT10090,2023-01-09,2023-01-16,Oncology,Urgent,Colon Cancer,High,54,Self-Pay,7,30767.27,0.0,3.9,3,2.2,8.0,0,0
+PT10091,2024-10-13,2024-10-26,Emergency,Urgent,Acute Appendicitis,High,20,Medicaid,13,38930.65,24484.16,1.9,3,3.3,5.7,0,0
+PT10092,2024-06-01,2024-06-09,Emergency,Emergency,Heart Attack,High,44,HMO,8,25596.56,20995.59,4.1,1,3.8,5.5,0,0
+PT10093,2024-07-10,2024-07-12,Internal Medicine,Urgent,Pneumonia,Moderate,49,HMO,2,9984.11,9168.64,3.1,0,2.3,8.2,0,0
+PT10094,2024-03-03,2024-03-08,Oncology,Emergency,Lung Cancer,High,75,PPO,5,22958.87,19652.84,6.3,3,3.4,9.9,0,1
+PT10095,2024-03-02,2024-03-05,Neurology,Urgent,Stroke,Low,75,Medicare,3,14870.65,10436.1,1.5,0,1.2,6.8,0,0
+PT10096,2024-03-30,2024-04-05,Internal Medicine,Urgent,Pneumonia,Moderate,45,HMO,6,19648.73,14407.7,3.2,0,2.8,7.3,0,0
+PT10097,2023-10-12,2023-10-23,Internal Medicine,Emergency,COPD,High,24,Medicaid,11,28166.11,22079.05,4.4,1,2.9,8.9,0,0
+PT10098,2024-04-01,2024-04-07,Emergency,Emergency,Stroke,High,22,Private Insurance,6,21857.2,17831.43,7.5,2,3.2,7.1,0,0
+PT10099,2023-09-05,2023-09-19,Oncology,Emergency,Lung Cancer,High,65,Self-Pay,14,54913.6,0.0,3.9,2,,5.7,0,0
+PT10100,2024-01-09,2024-01-13,Neurology,Urgent,Epilepsy,Moderate,65,Medicare,4,19251.49,,1.3,2,2.8,9.7,0,0
+PT10101,2023-02-19,2023-03-07,Oncology,Emergency,Colon Cancer,Critical,82,Medicare,16,73665.45,,6.5,1,3.1,,0,0
+PT10102,2023-06-28,2023-07-04,Oncology,Elective,Breast Cancer,Moderate,66,PPO,6,22787.48,17359.42,0.8,0,1.3,9.8,0,0
+PT10103,2024-12-28,2025-01-04,General Surgery,Elective,Hernia Repair,Moderate,79,Medicare,7,32861.01,23578.76,0.7,3,1.3,8.2,0,0
+PT10104,2024-02-25,2024-03-01,Oncology,Elective,Lung Cancer,Moderate,81,Medicaid,5,20755.21,13007.11,0.5,1,2.9,5.6,0,0
+PT10105,2023-11-12,2023-11-25,Cardiology,Urgent,Arrhythmia,High,81,PPO,13,43145.3,31961.83,1.7,2,3.4,7.3,1,0
+PT10106,2023-09-06,2023-09-15,Emergency,Emergency,Heart Attack,Critical,47,PPO,9,32287.96,,4.8,1,3.6,6.6,1,1
+PT10107,2023-01-01,2023-01-08,Emergency,Urgent,Acute Appendicitis,High,42,Private Insurance,7,23477.8,20130.47,0.6,2,3.3,6.2,0,0
+PT10108,2024-11-23,2024-11-26,Cardiology,Elective,Heart Failure,Low,73,PPO,3,13060.89,9887.07,1.6,3,2.5,9.3,0,0
+PT10109,2024-01-10,2024-01-22,General Surgery,Urgent,Appendectomy,High,50,Private Insurance,12,47378.13,40493.16,3.9,1,2.5,8.8,0,0
+PT10110,2024-08-18,2024-08-27,Pediatrics,Emergency,Asthma,High,10,Medicare,9,37063.96,24273.93,3.5,2,2.0,9.6,0,0
+PT10111,2023-01-21,2023-02-04,Cardiology,Emergency,Hypertension,Critical,80,HMO,14,45966.94,40581.51,6.9,1,3.0,8.2,0,0
+PT10112,2024-12-05,2024-12-09,General Surgery,Elective,Gallbladder Removal,Low,75,Medicare,4,18526.33,13387.4,1.7,1,2.5,7.6,0,1
+PT10113,2023-12-01,2023-12-09,Orthopedics,Elective,Sports Injury,Moderate,77,HMO,8,20065.95,16860.24,0.9,3,2.6,8.7,0,0
+PT10114,2023-08-29,2023-09-01,Orthopedics,Elective,Joint Replacement,Low,64,PPO,3,13414.76,10774.95,1.2,2,1.5,8.1,0,0
+PT10115,2023-11-14,2023-11-16,Emergency,Urgent,Heart Attack,Moderate,48,Self-Pay,2,8697.77,0.0,1.2,2,2.7,5.8,1,1
+PT10116,2023-03-30,2023-04-09,Neurology,Emergency,Epilepsy,Critical,62,Self-Pay,10,49629.41,0.0,4.4,3,4.0,6.4,1,0
+PT10117,2023-02-20,2023-02-28,Orthopedics,Emergency,Spinal Injury,High,48,Medicaid,8,30006.05,23458.49,5.7,2,2.5,5.6,0,0
+PT10118,2024-10-13,2024-10-15,Internal Medicine,Urgent,Pneumonia,Moderate,25,Self-Pay,2,10455.45,0.0,3.7,0,1.5,9.3,0,0
+PT10119,2024-06-30,2024-07-14,Pediatrics,Emergency,Gastroenteritis,High,12,Medicaid,14,42632.32,28039.13,3.9,1,2.4,6.3,0,0
+PT10120,2023-08-02,2023-08-06,General Surgery,Urgent,Gallbladder Removal,Low,30,Medicaid,4,18470.33,14769.68,3.0,2,1.7,9.6,0,0
+PT10121,2023-08-30,2023-09-11,Orthopedics,Emergency,Spinal Injury,Critical,28,PPO,12,56579.6,49993.31,5.8,2,4.0,5.5,0,0
+PT10122,2023-02-23,2023-03-02,Emergency,Emergency,Stroke,Moderate,80,Private Insurance,7,24644.65,21300.05,7.6,0,2.5,7.5,0,0
+PT10123,2023-07-10,2023-07-13,Oncology,Elective,Lung Cancer,Low,66,Self-Pay,3,13391.94,0.0,1.4,2,2.9,6.3,0,0
+PT10124,2024-08-09,2024-08-20,Emergency,Emergency,Stroke,Critical,60,Medicaid,11,41891.71,31354.45,6.4,3,3.7,,1,0
+PT10125,2024-02-11,2024-02-25,Emergency,Emergency,Stroke,High,77,Medicaid,14,35168.86,27219.73,4.3,1,2.0,7.6,0,1
+PT10126,2023-03-01,2023-03-04,Oncology,Elective,Lung Cancer,Low,46,Private Insurance,3,13138.33,10174.35,1.7,0,1.4,7.0,0,0
+PT10127,2023-07-06,2023-07-16,Internal Medicine,Emergency,COPD,High,60,PPO,10,50430.6,37952.67,5.9,3,3.3,,0,0
+PT10128,2024-09-14,2024-09-21,Cardiology,Elective,Heart Failure,Moderate,49,PPO,7,27903.62,25360.34,0.4,3,1.6,6.1,0,0
+PT10129,2024-11-06,2024-11-25,Emergency,Emergency,Acute Appendicitis,Critical,21,HMO,19,78729.09,69983.35,5.6,3,3.8,4.1,0,0
+PT10130,2023-05-10,2023-05-14,Cardiology,Elective,Arrhythmia,Low,59,Medicaid,4,19780.66,13391.88,1.7,4,1.2,8.2,0,1
+PT10131,2024-06-04,2024-06-07,Emergency,Urgent,Trauma,Moderate,45,Self-Pay,3,13996.51,0.0,3.5,1,1.4,8.5,0,0
+PT10132,2023-03-18,2023-03-23,Emergency,Emergency,Heart Attack,High,29,Self-Pay,5,24425.81,0.0,2.6,3,2.8,,1,0
+PT10133,2024-09-22,2024-09-26,Neurology,Elective,Migraine,Moderate,41,Medicaid,4,20197.46,15939.47,1.6,1,2.0,5.7,0,0
+PT10134,2024-07-23,2024-07-27,Cardiology,Emergency,Heart Failure,Moderate,45,Private Insurance,4,16768.52,14380.31,3.0,3,2.1,5.7,0,0
+PT10135,2024-05-23,2024-06-01,General Surgery,Urgent,Tumor Removal,Moderate,37,Medicare,9,41597.73,32643.36,2.6,1,1.9,8.4,0,0
+PT10136,2023-08-27,2023-09-08,Pediatrics,Emergency,Asthma,High,7,Private Insurance,12,34515.78,25305.16,7.5,3,3.0,8.9,0,0
+PT10137,2024-03-30,2024-04-01,Oncology,Urgent,Lung Cancer,Low,52,PPO,2,13681.96,10288.55,2.1,2,1.9,8.1,0,0
+PT10138,2023-01-18,2023-01-20,Internal Medicine,Elective,Diabetes,Low,35,HMO,2,10140.95,,1.3,1,1.3,8.4,0,1
+PT10139,2024-08-20,2024-08-28,General Surgery,Elective,Hernia Repair,Moderate,37,Medicare,8,38323.74,26599.15,1.7,4,2.8,9.6,0,0
+PT10140,2023-11-06,2023-11-11,Emergency,Urgent,Trauma,Moderate,20,PPO,5,18156.16,13639.16,2.5,1,1.3,5.6,0,0
+PT10141,2023-10-19,2023-10-26,Emergency,Emergency,Trauma,Moderate,33,Self-Pay,7,21785.22,0.0,1.4,1,1.7,5.1,0,0
+PT10142,2023-10-10,2023-10-17,Emergency,Emergency,Trauma,High,64,Medicare,7,36593.2,26909.66,5.0,1,3.7,8.5,0,0
+PT10143,2024-10-04,2024-10-07,Cardiology,Elective,Coronary Artery Disease,Low,50,PPO,3,16989.95,12146.39,1.0,4,1.6,7.9,1,0
+PT10144,2023-03-15,2023-03-24,Neurology,Emergency,Stroke,High,63,Medicaid,9,49851.05,38187.26,7.5,1,3.8,5.3,0,0
+PT10145,2024-12-05,2024-12-07,Oncology,Elective,Leukemia,Low,73,Self-Pay,2,12912.86,0.0,1.3,2,3.0,5.1,0,0
+PT10146,2024-08-19,2024-09-07,Cardiology,Emergency,Arrhythmia,Critical,74,Self-Pay,19,101577.13,0.0,2.6,2,4.0,7.9,1,0
+PT10147,2023-09-09,2023-09-11,Pediatrics,Elective,Ear Infection,Low,10,Private Insurance,2,8561.0,7879.93,2.0,0,1.2,7.5,0,0
+PT10148,2024-12-03,2024-12-14,Internal Medicine,Urgent,Pneumonia,High,26,Medicaid,11,37332.98,23337.85,1.9,3,2.3,9.2,0,0
+PT10149,2024-12-26,2025-01-02,Oncology,Elective,Breast Cancer,Moderate,55,Self-Pay,7,20983.27,0.0,1.7,1,1.1,5.7,0,0
+PT10150,2024-01-31,2024-02-04,Orthopedics,Elective,Fracture,Low,21,HMO,4,15161.67,11299.18,1.0,2,2.7,9.9,0,0
+PT10151,2023-11-26,2023-12-02,Cardiology,Urgent,Arrhythmia,Moderate,51,Self-Pay,6,20266.15,0.0,1.5,3,2.6,8.0,1,1
+PT10152,2024-07-21,2024-07-26,General Surgery,Urgent,Gallbladder Removal,Moderate,43,PPO,5,20942.64,17540.81,2.1,2,2.4,9.4,0,0
+PT10153,2024-08-14,2024-08-18,Oncology,Elective,Leukemia,Moderate,62,PPO,4,19974.1,14677.72,0.5,1,2.3,5.6,0,0
+PT10154,2024-06-08,2024-06-22,Emergency,Emergency,Stroke,High,42,HMO,14,36396.86,30346.93,1.8,3,3.3,4.9,1,1
+PT10155,2024-01-09,2024-01-12,General Surgery,Urgent,Gallbladder Removal,Moderate,80,Self-Pay,3,20440.1,0.0,1.6,3,1.8,9.2,1,0
+PT10156,2024-12-22,2024-12-26,Oncology,Urgent,Lung Cancer,Moderate,67,Medicare,4,16109.58,12432.99,1.0,1,2.1,6.0,0,0
+PT10157,2024-06-29,2024-07-04,Cardiology,Urgent,Coronary Artery Disease,Moderate,53,Self-Pay,5,21402.56,0.0,1.2,1,1.8,7.8,0,0
+PT10158,2024-06-20,2024-07-06,Cardiology,Emergency,Hypertension,High,74,Private Insurance,16,82120.79,62972.17,1.1,2,2.8,7.1,1,0
+PT10159,2024-03-16,2024-03-18,Internal Medicine,Emergency,Pneumonia,Moderate,53,Private Insurance,2,8394.2,6989.12,4.7,2,2.5,9.4,0,0
+PT10160,2023-12-11,2023-12-21,Neurology,Emergency,Stroke,Critical,43,Self-Pay,10,59771.23,0.0,4.8,2,3.4,7.1,0,0
+PT10161,2024-08-14,2024-08-27,Emergency,Emergency,Trauma,High,52,Medicaid,13,55916.11,38758.78,7.5,1,3.2,5.3,1,0
+PT10162,2023-01-21,2023-01-28,Oncology,Elective,Leukemia,Moderate,54,HMO,7,27533.67,19620.96,1.6,1,1.1,9.1,0,0
+PT10163,2024-06-06,2024-06-08,Pediatrics,Elective,Asthma,Moderate,8,Medicare,2,10792.01,6536.62,0.9,2,1.3,,0,0
+PT10164,2024-09-25,2024-09-27,Neurology,Urgent,Migraine,Moderate,26,Private Insurance,2,13540.26,9694.72,3.9,1,2.5,8.1,0,0
+PT10165,2024-02-19,2024-02-24,General Surgery,Urgent,Appendectomy,Low,51,PPO,5,27280.72,19433.88,1.2,2,2.7,6.7,1,1
+PT10166,2024-12-12,2024-12-14,Cardiology,Elective,Heart Failure,Low,45,PPO,2,11028.67,9727.76,1.4,4,1.9,9.2,0,0
+PT10167,2024-01-26,2024-02-02,Neurology,Elective,Parkinsons Disease,Moderate,73,Medicaid,7,29774.07,20837.42,0.3,1,2.4,9.0,0,0
+PT10168,2024-02-07,2024-02-15,General Surgery,Emergency,Gallbladder Removal,High,34,HMO,8,37245.61,31660.18,1.3,2,2.3,6.6,0,0
+PT10169,2024-08-05,2024-08-08,General Surgery,Urgent,Appendectomy,Low,37,Self-Pay,3,19198.9,0.0,2.0,2,2.6,6.3,0,0
+PT10170,2023-09-25,2023-09-28,General Surgery,Urgent,Gallbladder Removal,Moderate,36,Self-Pay,3,20094.4,0.0,1.8,2,1.9,7.3,0,0
+PT10171,2024-03-02,2024-03-12,Cardiology,Emergency,Coronary Artery Disease,High,80,PPO,10,43914.43,41075.38,1.4,4,3.4,9.9,0,0
+PT10172,2023-08-27,2023-09-01,Orthopedics,Elective,Fracture,Moderate,42,Medicare,5,14921.26,11826.92,1.2,1,,,0,0
+PT10173,2024-05-02,2024-05-08,Orthopedics,Elective,Fracture,Moderate,39,Medicaid,6,25577.02,18118.95,1.4,2,1.5,7.2,0,0
+PT10174,2024-02-08,2024-02-12,Cardiology,Urgent,Hypertension,Low,56,Medicare,4,16884.58,11492.69,3.6,1,1.4,8.4,0,0
+PT10175,2024-05-07,2024-05-23,Emergency,Emergency,Heart Attack,Critical,63,PPO,16,76531.6,63939.94,5.9,3,3.7,6.4,0,1
+PT10176,2023-04-09,2023-04-23,General Surgery,Emergency,Appendectomy,High,24,HMO,14,60537.87,56146.42,7.2,2,2.6,6.0,0,0
+PT10177,2023-08-28,2023-08-30,Pediatrics,Elective,Gastroenteritis,Low,13,Private Insurance,2,10697.3,9999.9,0.3,0,1.4,8.4,0,1
+PT10178,2023-11-19,2023-11-23,Cardiology,Urgent,Hypertension,Low,53,HMO,4,17048.34,14776.71,0.9,3,2.3,7.1,0,0
+PT10179,2024-07-11,2024-07-15,Orthopedics,Urgent,Spinal Injury,Low,60,Medicaid,4,18800.19,12798.69,3.8,2,2.2,6.5,0,0
+PT10180,2023-06-01,2023-06-02,Emergency,Urgent,Acute Appendicitis,Low,74,Medicare,1,7448.44,4955.91,3.5,1,1.7,8.1,0,0
+PT10181,2024-03-05,2024-03-11,Emergency,Emergency,Trauma,Moderate,54,Self-Pay,6,19805.26,0.0,4.0,0,1.6,9.3,0,1
+PT10182,2024-06-30,2024-07-03,Internal Medicine,Elective,COPD,Moderate,76,HMO,3,9571.07,7814.27,1.2,0,1.1,7.6,0,0
+PT10183,2023-03-02,2023-03-08,Neurology,Emergency,Parkinsons Disease,Moderate,27,Medicare,6,28074.15,21058.85,4.6,1,2.7,9.0,0,0
+PT10184,2024-05-30,2024-06-03,Cardiology,Urgent,Arrhythmia,Moderate,55,PPO,4,16150.69,12225.73,3.2,3,2.7,8.7,0,0
+PT10185,2024-09-05,2024-09-09,Emergency,Urgent,Stroke,Moderate,46,PPO,4,15563.61,13760.0,4.0,1,1.3,8.0,0,0
+PT10186,2024-01-28,2024-02-09,Cardiology,Emergency,Coronary Artery Disease,Critical,57,Medicaid,12,74218.92,52679.73,5.4,2,,8.7,0,0
+PT10187,2024-03-29,2024-03-30,Oncology,Elective,Breast Cancer,Low,72,Private Insurance,1,10325.18,8029.52,0.1,0,2.6,5.8,0,0
+PT10188,2024-07-18,2024-07-21,Pediatrics,Elective,Gastroenteritis,Low,6,PPO,3,10269.04,9342.79,0.6,2,1.5,6.3,0,0
+PT10189,2023-10-05,2023-10-07,Neurology,Emergency,Parkinsons Disease,Moderate,66,PPO,2,13410.06,10105.18,5.5,0,2.1,5.3,0,0
+PT10190,2023-10-14,2023-10-19,Cardiology,Elective,Hypertension,Low,65,Private Insurance,5,15718.06,14804.59,0.6,2,2.7,6.1,0,0
+PT10191,2023-03-19,2023-03-26,Oncology,Emergency,Breast Cancer,Moderate,66,PPO,7,28501.85,20404.3,7.0,1,1.3,6.1,0,1
+PT10192,2024-11-07,2024-11-27,Orthopedics,Emergency,Joint Replacement,Critical,49,Self-Pay,20,68664.62,,5.2,4,4.7,6.6,0,0
+PT10193,2024-09-28,2024-10-08,Cardiology,Urgent,Coronary Artery Disease,Moderate,84,Medicaid,10,23218.54,17171.61,1.6,3,,5.6,0,0
+PT10194,2024-10-27,2024-11-03,Cardiology,Elective,Coronary Artery Disease,Moderate,78,Medicare,7,23960.5,16041.74,2.0,1,2.7,5.8,0,0
+PT10195,2024-08-05,2024-08-15,Orthopedics,Urgent,Joint Replacement,High,30,PPO,10,45827.47,34624.75,1.9,2,2.2,8.1,0,0
+PT10196,2023-10-10,2023-10-18,Cardiology,Urgent,Heart Failure,Moderate,80,HMO,8,32204.4,28938.18,2.4,3,2.1,8.4,0,1
+PT10197,2023-11-30,2023-12-17,General Surgery,Emergency,Gallbladder Removal,High,33,Self-Pay,17,55836.45,0.0,5.9,2,3.4,4.1,0,0
+PT10198,2024-08-23,2024-08-29,Oncology,Emergency,Breast Cancer,Moderate,79,PPO,6,17740.99,13088.62,5.4,2,1.8,5.4,0,0
+PT10199,2023-08-04,2023-08-12,Internal Medicine,Urgent,COPD,High,42,Medicaid,8,31949.71,23691.85,1.8,3,2.3,8.5,0,0
+PT10200,2023-09-05,2023-09-25,Internal Medicine,Emergency,COPD,Critical,47,Self-Pay,20,95900.96,0.0,5.5,3,3.6,5.4,0,0
+PT10201,2024-10-03,2024-10-06,Oncology,Elective,Lung Cancer,Low,48,Medicaid,3,12988.53,9336.25,0.3,0,2.9,7.9,0,0
+PT10202,2024-06-19,2024-06-28,Oncology,Emergency,Colon Cancer,High,80,Medicare,9,43798.52,34261.68,2.8,2,2.5,6.2,0,0
+PT10203,2023-04-20,2023-04-26,Pediatrics,Urgent,Ear Infection,High,11,Medicare,6,33214.05,21249.29,2.4,1,2.4,6.2,0,1
+PT10204,2023-06-03,2023-06-09,Pediatrics,Urgent,Gastroenteritis,Moderate,9,PPO,6,14359.67,10546.75,2.7,0,2.6,7.3,0,0
+PT10205,2024-08-18,2024-08-21,Internal Medicine,Elective,Diabetes,Low,20,Private Insurance,3,9632.8,6882.53,0.2,0,2.8,6.5,0,0
+PT10206,2023-04-19,2023-04-27,Oncology,Urgent,Breast Cancer,High,85,Self-Pay,8,43019.5,0.0,2.1,2,3.7,9.6,0,1
+PT10207,2024-06-04,2024-06-10,Internal Medicine,Elective,COPD,Moderate,37,Medicaid,6,23634.01,16242.92,0.4,0,2.7,5.5,0,0
+PT10208,2023-11-22,2023-11-25,Oncology,Urgent,Leukemia,Moderate,53,Private Insurance,3,16044.44,15062.8,1.4,1,2.8,5.4,0,0
+PT10209,2023-11-16,2023-11-18,Neurology,Elective,Migraine,Low,23,HMO,2,14688.78,12522.67,0.4,2,1.7,5.3,0,1
+PT10210,2023-04-25,2023-05-01,Pediatrics,Emergency,Pneumonia,High,14,HMO,6,24892.15,18673.71,6.5,3,2.0,9.7,0,0
+PT10211,2023-07-27,2023-08-05,General Surgery,Elective,Gallbladder Removal,Moderate,34,Medicare,9,39325.56,29416.18,1.5,2,2.2,6.5,0,0
+PT10212,2024-06-23,2024-07-13,Emergency,Emergency,Acute Appendicitis,Critical,41,Self-Pay,20,102537.88,0.0,2.1,2,4.7,4.5,0,0
+PT10213,2023-08-21,2023-09-05,Orthopedics,Urgent,Sports Injury,High,18,Medicare,15,53739.78,38242.28,0.7,2,2.3,7.0,1,1
+PT10214,2024-11-15,2024-11-17,Pediatrics,Emergency,Pneumonia,Moderate,4,HMO,2,10184.12,8649.61,7.7,1,2.6,6.3,0,0
+PT10215,2024-08-28,2024-09-10,Neurology,Emergency,Parkinsons Disease,High,48,HMO,13,61927.85,46903.75,1.6,2,3.6,8.3,0,0
+PT10216,2023-07-22,2023-07-27,Orthopedics,Urgent,Sports Injury,Low,22,Medicare,5,17484.45,11201.1,4.0,1,2.2,9.9,1,0
+PT10217,2024-02-01,2024-02-09,Cardiology,Emergency,Coronary Artery Disease,High,72,PPO,8,35417.42,29544.93,2.8,2,2.3,6.4,1,0
+PT10218,2023-01-21,2023-01-25,General Surgery,Elective,Appendectomy,Low,60,Self-Pay,4,24581.38,0.0,1.9,4,1.3,6.7,0,1
+PT10219,2024-07-11,2024-07-21,Orthopedics,Elective,Sports Injury,Moderate,29,Medicare,10,25768.33,17833.3,0.9,4,1.1,8.5,0,0
+PT10220,2023-01-20,2023-02-03,Neurology,Emergency,Parkinsons Disease,Critical,64,PPO,14,58298.14,54222.78,4.2,1,4.3,5.2,0,0
+PT10221,2023-02-10,2023-02-18,Cardiology,Urgent,Heart Failure,Moderate,55,Medicaid,8,23992.75,15167.58,1.3,1,2.9,6.8,1,0
+PT10222,2023-07-31,2023-08-14,Cardiology,Urgent,Coronary Artery Disease,High,61,Medicare,14,44044.98,30326.25,0.8,3,2.7,4.6,0,0
+PT10223,2024-03-23,2024-04-03,Emergency,Emergency,Acute Appendicitis,Critical,51,PPO,11,50639.17,36700.96,6.1,2,4.5,4.2,0,0
+PT10224,2023-11-05,2023-11-09,General Surgery,Urgent,Tumor Removal,Low,53,Medicare,4,22722.8,16567.75,1.3,1,,5.2,0,0
+PT10225,2023-02-26,2023-03-05,Emergency,Urgent,Trauma,High,26,Medicaid,7,25136.78,19474.33,2.2,1,2.9,6.4,0,0
+PT10226,2023-03-12,2023-03-16,Pediatrics,Elective,Ear Infection,Moderate,17,PPO,4,11193.92,8812.49,0.8,2,2.6,6.2,0,0
+PT10227,2024-07-13,2024-07-15,Orthopedics,Elective,Spinal Injury,Low,18,Medicare,2,10856.01,7406.17,0.8,2,2.0,6.2,0,0
+PT10228,2024-10-20,2024-10-26,Internal Medicine,Urgent,COPD,Moderate,55,Private Insurance,6,21767.89,18102.13,0.8,1,2.4,6.3,0,0
+PT10229,2023-11-14,2023-11-21,Neurology,Urgent,Stroke,Moderate,68,PPO,7,31233.82,27865.78,3.6,0,2.5,6.6,0,0
+PT10230,2023-05-08,2023-05-12,Cardiology,Elective,Hypertension,Moderate,83,Private Insurance,4,21508.09,19997.29,1.6,1,1.4,6.7,0,0
